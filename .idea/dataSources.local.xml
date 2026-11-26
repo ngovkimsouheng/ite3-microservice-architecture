@@ -47,5 +47,37 @@
         </introspection-scope>
       </schema-mapping>
     </data-source>
+    <data-source name="postgres-cdc" uuid="90ce6d9e-fd0c-4c00-a62b-aac561f52bbf">
+      <database-info product="PostgreSQL" version="16.16" jdbc-version="4.2" driver-name="PostgreSQL JDBC Driver" driver-version="42.7.13" dbms="POSTGRES" exact-version="16.16" exact-driver-version="42.7">
+        <identifier-quote-string>&quot;</identifier-quote-string>
+      </database-info>
+      <case-sensitivity plain-identifiers="lower" quoted-identifiers="exact" />
+      <secret-storage>master_key</secret-storage>
+      <user-name>iteuser</user-name>
+      <schema-mapping>
+        <introspection-scope>
+          <node kind="database" qname="@">
+            <node kind="schema" qname="@" />
+          </node>
+        </introspection-scope>
+      </schema-mapping>
+    </data-source>
+    <data-source name="oracle-cdc" uuid="5e201c80-cc7f-403f-ac50-b2d12a261ef7">
+      <database-info product="Oracle" version="Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free&#10;Version 23.26.4.0.0" jdbc-version="4.3" driver-name="Oracle JDBC driver" driver-version="23.26.2.0.0" dbms="ORACLE" exact-version="23.26.4.0.0" exact-driver-version="23.26">
+        <extra-name-characters>$#</extra-name-characters>
+        <identifier-quote-string>&quot;</identifier-quote-string>
+      </database-info>
+      <case-sensitivity plain-identifiers="upper" quoted-identifiers="exact" />
+      <secret-storage>master_key</secret-storage>
+      <user-name>iteuser</user-name>
+      <schema-mapping>
+        <introspection-scope>
+          <node kind="schema">
+            <name qname="@" />
+            <name qname="PUBLIC" />
+          </node>
+        </introspection-scope>
+      </schema-mapping>
+    </data-source>
   </component>
 </project>

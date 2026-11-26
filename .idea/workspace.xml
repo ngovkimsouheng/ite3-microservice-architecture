@@ -8,7 +8,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10f6d67e-457c-4ccc-a6fb-a45b02d24fe0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/db-forest-config.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/db-forest-config.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bronze_customer_events.json" beforeDir="false" afterPath="$PROJECT_DIR$/bronze_customer_events.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/debezium/slides_content.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/flow1_kafka_consumer.py" beforeDir="false" afterPath="$PROJECT_DIR$/flow1_kafka_consumer.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -132,54 +140,62 @@
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Docker.consul/docker-compose.yaml: Compose Deployment.executor": "Run",
-    "Docker.kafka/docker-compose.yaml: Compose Deployment.executor": "Run",
-    "Docker.nexus: Compose Deployment.executor": "Run",
-    "Docker.postgres/docker-compose.yaml: Compose Deployment.executor": "Run",
-    "Gradle.Build discovery-service.executor": "Run",
-    "Gradle.Build istad-common.executor": "Run",
-    "Gradle.Build istad-ite-project.executor": "Run",
-    "Gradle.Download Sources.executor": "Run",
-    "Gradle.build-logic [dependencies].executor": "Run",
-    "Gradle.istad-ite-project [:istad-common:jar].executor": "Run",
-    "HTTP Request.generated-requests | #50.executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.BusinessApplication.executor": "Run",
-    "Spring Boot.CustomerApplicationService.executor": "Run",
-    "Spring Boot.DiscoveryServiceApplication.executor": "Run",
-    "Spring Boot.GatewayServerApplication.executor": "Run",
-    "Spring Boot.IamServiceApplication (1).executor": "Run",
-    "Spring Boot.IamServiceApplication.executor": "Run",
-    "Spring Boot.OrderApplicationService.executor": "Run",
-    "Spring Boot.PaymentApplicationService.executor": "Run",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "assignment__08",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/TUF/Desktop/istad-ite-project/microservice/iam-service/iam-web/public",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Docker.consul/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.kafka/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.nexus: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.oracle/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.postgres/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build discovery-service.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build istad-common.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build istad-ite-project.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.build-logic [dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.istad-ite-project [:istad-common:jar].executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #50.executor&quot;: &quot;Run&quot;,
+    &quot;Python.flow1_kafka_consumer.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.BusinessApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.CustomerApplicationService.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.DiscoveryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.IamServiceApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.IamServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.OrderApplicationService.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.PaymentApplicationService.executor&quot;: &quot;Run&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;assignment__08&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/TUF/Desktop/istad-ite-project/microservice/iam-service/iam-web/public&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;oracle&quot;,
+      &quot;postgresql&quot;
+    ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\TUF\Desktop\istad-ite-project\microservice\iam-service\iam-web\public" />
@@ -202,7 +218,7 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Docker.nexus: Compose Deployment">
+  <component name="RunManager" selected="Python.flow1_kafka_consumer">
     <configuration name="istad-ite-project [:istad-common:jar]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -239,23 +255,32 @@
       <option name="filePath" />
       <method v="2" />
     </configuration>
+    <configuration name="flow1_kafka_consumer" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="istad-ite-project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/flow1_kafka_consumer.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="BusinessApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="business-service.business-service-main.main" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.business.BusinessApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="CustomerApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="customer-service.customer-service-main.main" />
-      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.customer.CustomerApplicationService" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="kh.edu.istad.platform.customer.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -285,20 +310,6 @@
       <module name="iam-service.iam-main.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.iam.IamServiceApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="OrderApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="order-service.order-service-main.main" />
-      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.order.OrderApplicationService" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="kh.edu.istad.platform.order.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -338,24 +349,32 @@
       </deployment>
       <method v="2" />
     </configuration>
+    <configuration name="oracle/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="sourceFilePath" value="deployment/oracle/docker-compose.yaml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
     <list>
+      <item itemvalue="Docker.oracle/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Docker.nexus: Compose Deployment" />
       <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Gradle.istad-ite-project [:istad-common:jar]" />
+      <item itemvalue="Python.flow1_kafka_consumer" />
       <item itemvalue="Spring Boot.IamServiceApplication (1)" />
       <item itemvalue="Spring Boot.BusinessApplication" />
       <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
       <item itemvalue="Spring Boot.PaymentApplicationService" />
-      <item itemvalue="Spring Boot.CustomerApplicationService" />
-      <item itemvalue="Spring Boot.OrderApplicationService" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.flow1_kafka_consumer" />
+        <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
+        <item itemvalue="Docker.oracle/docker-compose.yaml: Compose Deployment" />
         <item itemvalue="Docker.nexus: Compose Deployment" />
         <item itemvalue="Gradle.istad-ite-project [:istad-common:jar]" />
-        <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Spring Boot.CustomerApplicationService" />
-        <item itemvalue="Spring Boot.OrderApplicationService" />
       </list>
     </recent_temporary>
   </component>
@@ -430,7 +449,15 @@
       <workItem from="1795163218195" duration="659000" />
       <workItem from="1795356278809" duration="227000" />
       <workItem from="1795356995698" duration="11910000" />
-      <workItem from="1795445025929" duration="472000" />
+      <workItem from="1795445025929" duration="12799000" />
+      <workItem from="1795506978323" duration="1838000" />
+      <workItem from="1795576173204" duration="6030000" />
+      <workItem from="1795590680124" duration="4396000" />
+      <workItem from="1795612184701" duration="11519000" />
+      <workItem from="1795664570167" duration="1728000" />
+      <workItem from="1795678090841" duration="2651000" />
+      <workItem from="1795691121772" duration="7520000" />
+      <workItem from="1795711254140" duration="9035000" />
     </task>
     <servers />
   </component>
