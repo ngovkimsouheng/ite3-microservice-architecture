@@ -15,12 +15,14 @@ spring:
   cloud:
 
     consul:
+      host: localhost
+      port: 8500
       discovery:
         health-check-url: http://host.docker.internal:${server.port}/actuator/health
         prefer-ip-address: true
         service-name: ${spring.application.name}
         instance-id: ${spring.application.name}-${random.value}
-        enabled: false
+        enabled: true
         lower-case-service-id: true
     gateway:
       server:
@@ -69,6 +71,14 @@ spring:
                 - Path=/customer-service/**
               filters:
                 - RewritePath=/customer-service/?(?<segment>.*), /$\{segment}
+                - TokenRelay
+            - id: fastapi-service
+              order: -1
+              uri: lb://fastapi-service
+              predicates:
+                - Path=/fastapi-service/**
+              filters:
+                - RewritePath=/fastapi-service/?(?<segment>.*), /$\{segment}
                 - TokenRelay
             # nextjs must stay at the end as fallback
             #            - id: nextjs

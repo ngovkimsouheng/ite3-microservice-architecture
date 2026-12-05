@@ -8,15 +8,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10f6d67e-457c-4ccc-a6fb-a45b02d24fe0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/db-forest-config.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/db-forest-config.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/bronze_customer_events.json" beforeDir="false" afterPath="$PROJECT_DIR$/bronze_customer_events.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/deployment/debezium/slides_content.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/flow1_kafka_consumer.py" beforeDir="false" afterPath="$PROJECT_DIR$/flow1_kafka_consumer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Flow2_Kafka_CDC_Streaming.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Flow2_Kafka_CDC_Streaming.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/flow2_databricks_spark_streaming.py" beforeDir="false" afterPath="$PROJECT_DIR$/flow2_databricks_spark_streaming.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/src/main/resources/application.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -143,9 +140,11 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;Docker.consul/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.debezium/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
     &quot;Docker.kafka/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
     &quot;Docker.nexus: Compose Deployment.executor&quot;: &quot;Run&quot;,
     &quot;Docker.oracle/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.postgres-cdc/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
     &quot;Docker.postgres/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Build discovery-service.executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Build istad-common.executor&quot;: &quot;Run&quot;,
@@ -217,33 +216,21 @@
         <option value="SpringBootApplicationConfigurationType" />
       </set>
     </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="GatewayServerApplication" value="STOPPED" />
+              <entry key="IamServiceApplication (1)" value="STOPPED" />
+              <entry key="PaymentApplicationService" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
-  <component name="RunManager" selected="Python.flow1_kafka_consumer">
-    <configuration name="istad-ite-project [:istad-common:jar]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list>
-            <option value=":istad-common:jar" />
-          </list>
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
-      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
-      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
-      <DebugAllEnabled>false</DebugAllEnabled>
-      <RunAsTest>false</RunAsTest>
-      <GradleProfilingDisabled>false</GradleProfilingDisabled>
-      <GradleCoverageDisabled>false</GradleCoverageDisabled>
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Spring Boot.GatewayServerApplication">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="istad-common.istad-common-bom" />
       <method v="2">
@@ -292,6 +279,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="gateway-server_main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.gateway.GatewayServerApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="kh.edu.istad.platform.gateway.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="IamServiceApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <envs>
         <env name="DATASOURCE_PASSWORD" value="qwerqwer" />
@@ -333,6 +334,14 @@
       </deployment>
       <method v="2" />
     </configuration>
+    <configuration name="debezium/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="sourceFilePath" value="deployment/debezium/docker-compose.yaml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
     <configuration name="kafka/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
       <deployment type="docker-compose.yml">
         <settings>
@@ -341,40 +350,32 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="nexus: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+    <configuration name="postgres-cdc/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
       <deployment type="docker-compose.yml">
         <settings>
-          <option name="sourceFilePath" value="deployment/nexus/docker-compose.yml" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
-    <configuration name="oracle/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
-      <deployment type="docker-compose.yml">
-        <settings>
-          <option name="sourceFilePath" value="deployment/oracle/docker-compose.yaml" />
+          <option name="sourceFilePath" value="deployment/postgres-cdc/docker-compose.yaml" />
         </settings>
       </deployment>
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Docker.oracle/docker-compose.yaml: Compose Deployment" />
-      <item itemvalue="Docker.nexus: Compose Deployment" />
+      <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
+      <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
-      <item itemvalue="Gradle.istad-ite-project [:istad-common:jar]" />
       <item itemvalue="Python.flow1_kafka_consumer" />
-      <item itemvalue="Spring Boot.IamServiceApplication (1)" />
       <item itemvalue="Spring Boot.BusinessApplication" />
       <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
+      <item itemvalue="Spring Boot.IamServiceApplication (1)" />
       <item itemvalue="Spring Boot.PaymentApplicationService" />
+      <item itemvalue="Spring Boot.GatewayServerApplication" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.flow1_kafka_consumer" />
+        <item itemvalue="Spring Boot.GatewayServerApplication" />
+        <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
+        <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
         <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Docker.oracle/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Docker.nexus: Compose Deployment" />
-        <item itemvalue="Gradle.istad-ite-project [:istad-common:jar]" />
+        <item itemvalue="Python.flow1_kafka_consumer" />
       </list>
     </recent_temporary>
   </component>
@@ -458,6 +459,13 @@
       <workItem from="1795678090841" duration="2651000" />
       <workItem from="1795691121772" duration="7520000" />
       <workItem from="1795711254140" duration="9035000" />
+      <workItem from="1795720713387" duration="26000" />
+      <workItem from="1795745999664" duration="4806000" />
+      <workItem from="1796034117601" duration="1390000" />
+      <workItem from="1796066263851" duration="675000" />
+      <workItem from="1796210108247" duration="1162000" />
+      <workItem from="1796278336105" duration="10226000" />
+      <workItem from="1796437455754" duration="3878000" />
     </task>
     <servers />
   </component>

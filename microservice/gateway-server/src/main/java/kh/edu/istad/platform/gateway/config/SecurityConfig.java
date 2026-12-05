@@ -1,7 +1,7 @@
 package kh.edu.istad.platform.gateway.config;
 
-import lombok.RequiredArgsConstructor;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -15,18 +15,23 @@ import org.springframework.security.web.server.authentication.logout.ServerLogou
 
 import java.net.URI;
 
-@Slf4j
 @Configuration
 @EnableWebFluxSecurity
-@RequiredArgsConstructor
 public class SecurityConfig {
 
+    private static final Logger log = LoggerFactory.getLogger(SecurityConfig.class);
+
     private final ReactiveClientRegistrationRepository clientRegistrationRepository;
+
+    public SecurityConfig(ReactiveClientRegistrationRepository clientRegistrationRepository) {
+        this.clientRegistrationRepository = clientRegistrationRepository;
+    }
 
     @Bean
     public SecurityWebFilterChain gatewayFilterChain (ServerHttpSecurity http) {
         return http
                 .authorizeExchange(exchange-> exchange
+                        .pathMatchers("/fastapi-service/**").permitAll()  //(Remove that line later when testing OAuth2 IAM.)
                         .pathMatchers("/actuator/health/**").permitAll()
                         .pathMatchers("/api/customers/**").authenticated()
                         .anyExchange().authenticated()
