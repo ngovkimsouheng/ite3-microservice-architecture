@@ -1,0 +1,13 @@
+Collecting grpcio
+  Downloading grpcio-1.86.0-cp315-cp315-win_amd64.whl.metadata (3.9 kB)
+Collecting grpcio-tools
+  Downloading grpcio_tools-1.86.0-cp315-cp315-win_amd64.whl.metadata (5.5 kB)
+Requirement already satisfied: protobuf in C:\Users\TUF\AppData\Local\Programs\Python\Python315\Lib\site-packages (7.36.2)
+Requirement already satisfied: typing-extensions~=4.12 in C:\Users\TUF\AppData\Local\Programs\Python\Python315\Lib\site-packages (from grpcio) (4.16.0)
+Downloading grpcio-1.86.0-cp315-cp315-win_amd64.whl (5.5 MB)
+   ---------------------------------------- 5.5/5.5 MB 3.7 MB/s  0:00:01
+Downloading grpcio_tools-1.86.0-cp315-cp315-win_amd64.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 6.0 MB/s  0:00:00
+Installing collected packages: grpcio, grpcio-tools
+
+Successfully installed grpcio-1.86.0 grpcio-tools-1.86.0

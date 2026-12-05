@@ -83,6 +83,14 @@ http:
         seconds: 10
       base-url: http://customer-service
 
+grpc:
+  client:
+    customer-service:
+      address: static://localhost:9090
+      negotiation-type: plaintext
+      enableKeepAlive: true
+      keepAliveWithoutCalls: true
+
 eureka:
   client:
     enabled: false

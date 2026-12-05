@@ -8,12 +8,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10f6d67e-457c-4ccc-a6fb-a45b02d24fe0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flow2_Kafka_CDC_Streaming.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Flow2_Kafka_CDC_Streaming.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/flow2_databricks_spark_streaming.py" beforeDir="false" afterPath="$PROJECT_DIR$/flow2_databricks_spark_streaming.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/grpc/CustomerGrpcServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/grpc/CustomerGrpcServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/app/routers/spring_ecosystem.py" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/app/routers/spring_ecosystem.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-client/src/main/java/kh/edu/istad/platform/order/client/adapter/CustomerGrpcClientAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-client/src/main/java/kh/edu/istad/platform/order/client/adapter/CustomerGrpcClientAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -221,8 +225,10 @@
         <entry key="SpringBootApplicationConfigurationType">
           <value>
             <map>
-              <entry key="GatewayServerApplication" value="STOPPED" />
+              <entry key="CustomerApplicationService" value="STOPPED" />
+              <entry key="GatewayServerApplication" value="FAILED" />
               <entry key="IamServiceApplication (1)" value="STOPPED" />
+              <entry key="OrderApplicationService" value="FAILED" />
               <entry key="PaymentApplicationService" value="STOPPED" />
             </map>
           </value>
@@ -230,7 +236,7 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.GatewayServerApplication">
+  <component name="RunManager" selected="Spring Boot.CustomerApplicationService">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="istad-common.istad-common-bom" />
       <method v="2">
@@ -242,32 +248,23 @@
       <option name="filePath" />
       <method v="2" />
     </configuration>
-    <configuration name="flow1_kafka_consumer" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="istad-ite-project" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/flow1_kafka_consumer.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="BusinessApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="business-service.business-service-main.main" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.business.BusinessApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CustomerApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="customer-service.customer-service-main.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.customer.CustomerApplicationService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="kh.edu.istad.platform.customer.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -315,6 +312,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="OrderApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="order-service.order-service-main.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.order.OrderApplicationService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="kh.edu.istad.platform.order.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="PaymentApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="payment-service.payment-service-main.main" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.payment.PaymentApplicationService" />
@@ -342,14 +353,6 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="kafka/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
-      <deployment type="docker-compose.yml">
-        <settings>
-          <option name="sourceFilePath" value="deployment/kafka/docker-compose.yaml" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
     <configuration name="postgres-cdc/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
       <deployment type="docker-compose.yml">
         <settings>
@@ -361,21 +364,21 @@
     <list>
       <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
-      <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
-      <item itemvalue="Python.flow1_kafka_consumer" />
       <item itemvalue="Spring Boot.BusinessApplication" />
       <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
       <item itemvalue="Spring Boot.IamServiceApplication (1)" />
       <item itemvalue="Spring Boot.PaymentApplicationService" />
+      <item itemvalue="Spring Boot.CustomerApplicationService" />
+      <item itemvalue="Spring Boot.OrderApplicationService" />
       <item itemvalue="Spring Boot.GatewayServerApplication" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.CustomerApplicationService" />
+        <item itemvalue="Spring Boot.OrderApplicationService" />
         <item itemvalue="Spring Boot.GatewayServerApplication" />
         <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
         <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Python.flow1_kafka_consumer" />
       </list>
     </recent_temporary>
   </component>
@@ -466,6 +469,7 @@
       <workItem from="1796210108247" duration="1162000" />
       <workItem from="1796278336105" duration="10226000" />
       <workItem from="1796437455754" duration="3878000" />
+      <workItem from="1796461055913" duration="8653000" />
     </task>
     <servers />
   </component>
