@@ -2,6 +2,8 @@ server:
   port: 9091
   forward-headers-strategy: framework
 spring:
+  compatibility-verifier:
+    enabled: false #start without changeing the version to 4.2.0 yet
   autoconfigure:
     exclude: net.devh.boot.grpc.server.autoconfigure.GrpcMetadataConsulConfiguration
   application:

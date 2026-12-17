@@ -22,4 +22,6 @@ public class MessageController {
         messagePublishUseCase.execute(message);
         return Mono.just(Map.of("message", "Message published successfully"));
     }
+
+
 }
