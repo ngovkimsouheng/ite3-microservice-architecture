@@ -4,7 +4,8 @@ server:
 spring:
   config:
     import: "optional:consul:"
-
+  kafka:
+    bootstrap-servers: localhost:29092, localhost:29094, localhost:29096
   application:
     name: order-service
 
@@ -15,6 +16,8 @@ spring:
     web-application-type: reactive
 
   cloud:
+    compatibility-verifier:
+      enabled: false #start without changeing the version to 4.2.0 yet
     consul:
       host: localhost
       port: 8500

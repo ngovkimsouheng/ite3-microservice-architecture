@@ -75,6 +75,7 @@
                   <project path="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-application-service" />
                   <project path="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-domain-core" />
                   <project path="$PROJECT_DIR$/microservice/order-service/order-service-main" />
+                  <project path="$PROJECT_DIR$/microservice/order-service/order-service-messaging" />
                   <project path="$PROJECT_DIR$/microservice/order-service/order-service-persistence" />
                   <project path="$PROJECT_DIR$/microservice/order-service/order-service-restapi" />
                 </projects>
@@ -137,6 +138,7 @@
             <option value="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-application-service" />
             <option value="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-domain-core" />
             <option value="$PROJECT_DIR$/microservice/order-service/order-service-main" />
+            <option value="$PROJECT_DIR$/microservice/order-service/order-service-messaging" />
             <option value="$PROJECT_DIR$/microservice/order-service/order-service-persistence" />
             <option value="$PROJECT_DIR$/microservice/order-service/order-service-restapi" />
             <option value="$PROJECT_DIR$/microservice/payment-service" />
@@ -168,6 +170,15 @@
           <set>
             <option value="$PROJECT_DIR$/build-logic" />
             <option value="$PROJECT_DIR$/istad-common-bom" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/microservice/notification-service" />
+        <option name="gradleJvm" value="21 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/microservice/notification-service" />
           </set>
         </option>
       </GradleProjectSettings>

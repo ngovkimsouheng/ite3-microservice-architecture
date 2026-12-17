@@ -8,16 +8,76 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10f6d67e-457c-4ccc-a6fb-a45b02d24fe0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/._ojdbc8-full-ora19" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._Javadoc-Readmes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._dms.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ojdbc.policy" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ojdbc8.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ojdbc8_g.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ojdbc8dms.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ojdbc8dms_g.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ons.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._oraclepki.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._orai18n.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._osdt_cert.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._osdt_core.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._simplefan.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._ucp.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._xdb.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._xmlparserv2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/._xmlparserv2_sans_jaxp_services.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._JDBC-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._Jdbc_Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._UCP_Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._simplefan-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._ucp-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._xdb-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/__MACOSX/ojdbc8-full-ora19/Javadoc-Readmes/._xmlparserv2-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/JDBC-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/Jdbc_Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/UCP_Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/simplefan-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/ucp-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/xdb-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Javadoc-Readmes/xmlparserv2-Javadoc-19c.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/Readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/dms.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ojdbc.policy" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ojdbc8.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ojdbc8_g.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ojdbc8dms.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ojdbc8dms_g.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ons.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/oraclepki.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/orai18n.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/osdt_cert.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/osdt_core.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/simplefan.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/ucp.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/xdb.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/xmlparserv2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/kafka/ojdbc8-full-ora19/ojdbc8-full-ora19/xmlparserv2_sans_jaxp_services.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservice/notification-service/src/main/java/kh/edu/istad/platform/notificationservice/listener/MessageEventListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-application-service/src/main/java/kh/edu/istad/platform/order/domain/port/out/message/MessagePublisher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservice/order-service/order-service-domain/order-application-service/src/main/java/kh/edu/istad/platform/order/domain/usecase/MessagePublishUseCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservice/order-service/order-service-messaging/src/main/java/kh/edu/istad/platform/order/messaging/publisher/MessagePublisherKafkaAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservice/order-service/order-service-restapi/src/main/java/kh/edu/istad/platform/order/restapi/controller/MessageController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/config/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/grpc/CustomerGrpcServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/java/kh/edu/istad/platform/customer/grpc/CustomerGrpcServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/customer-service/customer-service-main/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/app/routers/spring_ecosystem.py" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/app/routers/spring_ecosystem.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/fastapi-service/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/fastapi-service/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-client/src/main/java/kh/edu/istad/platform/order/client/adapter/CustomerGrpcClientAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-client/src/main/java/kh/edu/istad/platform/order/client/adapter/CustomerGrpcClientAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-cloud-common-conventions.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-cloud-common-conventions.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-common-conventions.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/src/main/groovy/spring-common-conventions.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/kafka/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-main/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-main/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/java/kh/edu/istad/platform/order/config/SecurityConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-restapi/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-restapi/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,6 +117,9 @@
     <projectState path="$PROJECT_DIR$/microservice/iam-service/iam-persistence">
       <ProjectState />
     </projectState>
+    <projectState path="$PROJECT_DIR$/microservice/notification-service">
+      <ProjectState />
+    </projectState>
   </component>
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
@@ -69,7 +132,12 @@
         </task>
         <projects_view>
           <tree_state>
-            <expand />
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="istad-ite-project" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
             <select />
           </tree_state>
         </projects_view>
@@ -80,8 +148,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Record" />
-        <option value="Interface" />
         <option value="Kotlin Class" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -141,66 +209,69 @@
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Docker.consul/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.debezium/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.kafka/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.nexus: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.oracle/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.postgres-cdc/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.postgres/docker-compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build discovery-service.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build istad-common.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build istad-ite-project.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.build-logic [dependencies].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.istad-ite-project [:istad-common:jar].executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.generated-requests | #50.executor&quot;: &quot;Run&quot;,
-    &quot;Python.flow1_kafka_consumer.executor&quot;: &quot;Run&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Spring Boot.BusinessApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.CustomerApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.DiscoveryServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.GatewayServerApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.IamServiceApplication (1).executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.IamServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.OrderApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.PaymentApplicationService.executor&quot;: &quot;Run&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;assignment__08&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/TUF/Desktop/istad-ite-project/microservice/iam-service/iam-web/public&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Docker.consul/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Docker.debezium/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Docker.kafka/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Docker.nexus: Compose Deployment.executor": "Run",
+    "Docker.oracle/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Docker.postgres-cdc/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Docker.postgres/docker-compose.yaml: Compose Deployment.executor": "Run",
+    "Gradle.Build discovery-service.executor": "Run",
+    "Gradle.Build istad-common.executor": "Run",
+    "Gradle.Build istad-ite-project.executor": "Run",
+    "Gradle.Build notification-service.executor": "Run",
+    "Gradle.Download Sources.executor": "Run",
+    "Gradle.build-logic [dependencies].executor": "Run",
+    "Gradle.istad-ite-project [:istad-common:jar].executor": "Run",
+    "HTTP Request.generated-requests | #50.executor": "Run",
+    "Python.flow1_kafka_consumer.executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.BusinessApplication.executor": "Run",
+    "Spring Boot.CustomerApplicationService.executor": "Run",
+    "Spring Boot.DiscoveryServiceApplication.executor": "Run",
+    "Spring Boot.GatewayServerApplication.executor": "Run",
+    "Spring Boot.IamServiceApplication (1).executor": "Run",
+    "Spring Boot.IamServiceApplication.executor": "Run",
+    "Spring Boot.NotificationServiceApplication.executor": "Run",
+    "Spring Boot.OrderApplicationService.executor": "Run",
+    "Spring Boot.PaymentApplicationService.executor": "Run",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "assignment__08",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/TUF/Desktop/istad-ite-project/deployment/kafka",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "preferences.editor.code.editing",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;oracle&quot;,
-      &quot;postgresql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "oracle",
+      "postgresql"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\TUF\Desktop\istad-ite-project\deployment\kafka" />
       <recent name="C:\Users\TUF\Desktop\istad-ite-project\microservice\iam-service\iam-web\public" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -226,8 +297,10 @@
           <value>
             <map>
               <entry key="CustomerApplicationService" value="STOPPED" />
-              <entry key="GatewayServerApplication" value="FAILED" />
+              <entry key="DiscoveryServiceApplication" value="STOPPED" />
+              <entry key="GatewayServerApplication" value="STOPPED" />
               <entry key="IamServiceApplication (1)" value="STOPPED" />
+              <entry key="NotificationServiceApplication" value="STOPPED" />
               <entry key="OrderApplicationService" value="FAILED" />
               <entry key="PaymentApplicationService" value="STOPPED" />
             </map>
@@ -312,6 +385,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="NotificationServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="notification-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.notificationservice.NotificationServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="OrderApplicationService" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <module name="order-service.order-service-main.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
@@ -364,6 +445,7 @@
     <list>
       <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
+      <item itemvalue="Spring Boot.NotificationServiceApplication" />
       <item itemvalue="Spring Boot.BusinessApplication" />
       <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
       <item itemvalue="Spring Boot.IamServiceApplication (1)" />
@@ -374,9 +456,9 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.CustomerApplicationService" />
         <item itemvalue="Spring Boot.OrderApplicationService" />
         <item itemvalue="Spring Boot.GatewayServerApplication" />
+        <item itemvalue="Spring Boot.CustomerApplicationService" />
         <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
         <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
       </list>
@@ -469,7 +551,11 @@
       <workItem from="1796210108247" duration="1162000" />
       <workItem from="1796278336105" duration="10226000" />
       <workItem from="1796437455754" duration="3878000" />
-      <workItem from="1796461055913" duration="8653000" />
+      <workItem from="1796461055913" duration="9056000" />
+      <workItem from="1796898016122" duration="5307000" />
+      <workItem from="1796908532559" duration="150000" />
+      <workItem from="1796959941400" duration="2842000" />
+      <workItem from="1797491383558" duration="10492000" />
     </task>
     <servers />
   </component>
