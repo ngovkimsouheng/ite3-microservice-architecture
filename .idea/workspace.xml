@@ -8,7 +8,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10f6d67e-457c-4ccc-a6fb-a45b02d24fe0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.ai/mcp/mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build-logic/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build-logic/src/main/groovy/springboot-common-conventions.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build-logic/src/main/groovy/springboot-common-conventions.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/libs.versions.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/GatewayRouteConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/gateway-server/src/main/java/kh/edu/istad/platform/gateway/config/GatewayRouteConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/order-service/order-service-main/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/payment-service/payment-service-main/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/payment-service/payment-service-main/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservice/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservice/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -111,6 +125,9 @@
     <commands />
     <urls />
   </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 5
@@ -171,6 +188,7 @@
     "Spring Boot.BusinessApplication.executor": "Run",
     "Spring Boot.CustomerApplicationService.executor": "Run",
     "Spring Boot.DiscoveryServiceApplication.executor": "Run",
+    "Spring Boot.GatewayServerApplication (1).executor": "Run",
     "Spring Boot.GatewayServerApplication.executor": "Run",
     "Spring Boot.IamServiceApplication (1).executor": "Run",
     "Spring Boot.IamServiceApplication.executor": "Run",
@@ -178,7 +196,7 @@
     "Spring Boot.OrderApplicationService.executor": "Run",
     "Spring Boot.PaymentApplicationService.executor": "Run",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "assignment__08",
+    "git-widget-placeholder": "kafka-cont",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/TUF/Desktop/istad-ite-project/deployment/kafka",
     "node.js.detected.package.eslint": "true",
@@ -227,10 +245,10 @@
         <entry key="SpringBootApplicationConfigurationType">
           <value>
             <map>
+              <entry key="BusinessApplication" value="STOPPED" />
               <entry key="CustomerApplicationService" value="STOPPED" />
               <entry key="DiscoveryServiceApplication" value="STOPPED" />
-              <entry key="GatewayServerApplication" value="STOPPED" />
-              <entry key="IamServiceApplication (1)" value="STOPPED" />
+              <entry key="IamServiceApplication (1)" value="FAILED" />
               <entry key="NotificationServiceApplication" value="STOPPED" />
               <entry key="OrderApplicationService" value="FAILED" />
               <entry key="PaymentApplicationService" value="STOPPED" />
@@ -240,7 +258,7 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.CustomerApplicationService">
+  <component name="RunManager" selected="Spring Boot.GatewayServerApplication">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="istad-common.istad-common-bom" />
       <method v="2">
@@ -281,7 +299,7 @@
       </method>
     </configuration>
     <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="gateway-server_main" />
+      <module name="gateway-server.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="kh.edu.istad.platform.gateway.GatewayServerApplication" />
       <extension name="coverage">
@@ -365,17 +383,17 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="postgres-cdc/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+    <configuration name="kafka/docker-compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
       <deployment type="docker-compose.yml">
         <settings>
-          <option name="sourceFilePath" value="deployment/postgres-cdc/docker-compose.yaml" />
+          <option name="sourceFilePath" value="deployment/kafka/docker-compose.yaml" />
         </settings>
       </deployment>
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
-      <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
       <item itemvalue="Spring Boot.NotificationServiceApplication" />
       <item itemvalue="Spring Boot.BusinessApplication" />
       <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
@@ -387,11 +405,11 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.OrderApplicationService" />
         <item itemvalue="Spring Boot.GatewayServerApplication" />
+        <item itemvalue="Spring Boot.OrderApplicationService" />
         <item itemvalue="Spring Boot.CustomerApplicationService" />
+        <item itemvalue="Docker.kafka/docker-compose.yaml: Compose Deployment" />
         <item itemvalue="Docker.debezium/docker-compose.yaml: Compose Deployment" />
-        <item itemvalue="Docker.postgres-cdc/docker-compose.yaml: Compose Deployment" />
       </list>
     </recent_temporary>
   </component>
@@ -486,7 +504,15 @@
       <workItem from="1796898016122" duration="5307000" />
       <workItem from="1796908532559" duration="150000" />
       <workItem from="1796959941400" duration="2842000" />
-      <workItem from="1797491383558" duration="10960000" />
+      <workItem from="1797491383558" duration="16050000" />
+      <workItem from="1797512423776" duration="887000" />
+      <workItem from="1797575205455" duration="455000" />
+      <workItem from="1797599773303" duration="270000" />
+      <workItem from="1797685963550" duration="13000" />
+      <workItem from="1797696597664" duration="362000" />
+      <workItem from="1797841173697" duration="141000" />
+      <workItem from="1797954171778" duration="2861000" />
+      <workItem from="1797957078288" duration="712000" />
     </task>
     <servers />
   </component>

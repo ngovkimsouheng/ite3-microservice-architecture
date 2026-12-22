@@ -54,6 +54,11 @@
                   <project path="$PROJECT_DIR$/microservice/discovery-service" />
                 </projects>
               </build>
+              <build path="$PROJECT_DIR$/microservice/gateway-server" name="gateway-server">
+                <projects>
+                  <project path="$PROJECT_DIR$/microservice/gateway-server" />
+                </projects>
+              </build>
               <build path="$PROJECT_DIR$/microservice/iam-service" name="iam-service">
                 <projects>
                   <project path="$PROJECT_DIR$/microservice/iam-service" />
@@ -123,6 +128,7 @@
             <option value="$PROJECT_DIR$/microservice/customer-service/customer-service-persistence" />
             <option value="$PROJECT_DIR$/microservice/customer-service/customer-service-restapi" />
             <option value="$PROJECT_DIR$/microservice/discovery-service" />
+            <option value="$PROJECT_DIR$/microservice/gateway-server" />
             <option value="$PROJECT_DIR$/microservice/iam-service" />
             <option value="$PROJECT_DIR$/microservice/iam-service/iam-domain" />
             <option value="$PROJECT_DIR$/microservice/iam-service/iam-domain/iam-application-service" />

@@ -1,6 +1,9 @@
 server:
   port: 9093
-  forward-headers-strategy: framework
+  request:
+    header:
+      forwarded:
+        strategy: framework
 spring:
   security:
     oauth2:

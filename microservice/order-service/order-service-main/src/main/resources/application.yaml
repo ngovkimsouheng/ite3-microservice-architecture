@@ -1,6 +1,9 @@
 server:
   port: 9092
-  forward-headers-strategy: framework
+  request:
+    header:
+      forwarded:
+        strategy: framework
 spring:
   config:
     import: "optional:consul:"

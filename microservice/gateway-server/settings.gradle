@@ -11,7 +11,12 @@ dependencyResolutionManagement {
     repositories {
         mavenCentral()
     }
+
+    versionCatalogs {
+        libs {
+            from(files("../../gradle/libs.versions.toml"))
+        }
+    }
 }
 
-rootProject.name = 'gateway-server'
-
+rootProject.name = "gateway-server"
